@@ -1,0 +1,75 @@
+{
+  "format": "gig-2027-packet-backup/v1",
+  "volume": "IV — Foreign Economic Policy",
+  "batch": 1,
+  "register_version": 507,
+  "original_register": "https://frus-global-issues-2027.jagwilson.chatgpt.site/print-packets/register.json",
+  "note": "Exact copies of previously published primary-source print packets. Their public site URLs remain unchanged. Canonical working citations and source boundaries are reproduced from the published register.",
+  "entries": [
+    {
+      "id": "iv-tokyo-kohl-growth-market-access-briefing-jul1993",
+      "title": "Tokyo briefing urges Kohl to back lower rates and a trade breakthrough, undated [July 1993]",
+      "vol": "1993–2000 · IV — Foreign Economic Policy, 1993–1996",
+      "kind": "Declassified archival record",
+      "file": "2016-0133-M-Release-B.pdf",
+      "pages": [
+        224,
+        225
+      ],
+      "source": "https://www.clintonlibrary.gov/sites/default/files/finding_aids_a_z/2026-04/2016-0133-M-Release-B.pdf#page=224",
+      "citation": "Source: William J. Clinton Presidential Library, Clinton Presidential Records, National Security Council, Records Management, OA/Box 868, POTUS Briefing Book–Economic Summit, Tokyo, Japan, July 6–10, 1993 [3]. “Meeting with German Chancellor Helmut Kohl,” undated [July 1993], paper no. 015, MDR 2016–0133–M, Release B, PDF scans 224–225. Confidential; declassified.",
+      "scope": "Both sheets of the undated contingency paper, including objectives, background and the full proposed talking points. The folder marker (scan 161) and docket (scan 163) identify the folder and the two-page document. They are not reproduced, nor are the adjacent withheld report marker and separate German economic outlook. The July 6–10 dates belong to the trip and briefing book, not to this paper or a confirmed bilateral meeting.",
+      "reason": "Shows how U.S. advisers linked German deficit cuts to possible Bundesbank easing and European recovery, and how they wanted Kohl to press France on Uruguay Round market access. The paper also proposes a German contribution to Russia’s privatization fund. These are proposed interventions, not evidence of what Clinton said or Kohl accepted.",
+      "packet_url": "https://frus-1993-96-fep-team-assist.jagwilson.chatgpt.site/packets/iv-tokyo-kohl-growth-market-access-briefing-jul1993.pdf",
+      "backup_path": "documents/iv-tokyo-kohl-growth-market-access-briefing-jul1993.pdf",
+      "sha256": "18ff19a306d4da55926d26449dee712d7b68ab82b1c9655644a7a8eb051ae5a7",
+      "bytes": 100700,
+      "provenance_page": 3
+    },
+    {
+      "id": "iv-tokyo-g7-summit-reform-options-jul1993",
+      "title": "Tokyo G-7 briefing weighs a less formal summit process, undated [July 1993]",
+      "vol": "1993–2000 · IV — Foreign Economic Policy, 1993–1996",
+      "kind": "Declassified archival record",
+      "file": "2016-0133-M-Release-B.pdf",
+      "pages": [
+        48,
+        49,
+        50
+      ],
+      "source": "https://www.clintonlibrary.gov/sites/default/files/finding_aids_a_z/2026-04/2016-0133-M-Release-B.pdf#page=48",
+      "citation": "Source: William J. Clinton Presidential Library, Clinton Presidential Records, National Security Council, Records Management, OA/Box 868, POTUS Briefing Books–Economic Summit, Tokyo, Japan, July 6–10, 1993 [1]. “Summit Reform,” undated [July 1993], paper no. 002, MDR 2016–0133–M, Release B, PDF scans 48–50. Confidential; declassified.",
+      "scope": "Complete three-page options paper, comprising goals, background, and recommendations. The archival docket on scan 2 identifies paper no. 002 and its extent. PDF scan 47 is a divider marker, and 51 begins a separately headed set of “Points To Be Made”; neither is reproduced. July 6–10 dates the trip and briefing book, not the undated paper.",
+      "reason": "Shows how U.S. advisers considered Prime Minister John Major’s call for less formal G-7 meetings, including a possible leaders-only Camp David retreat, a shorter preparatory process, and changes to ministerial participation. It records competing considerations and options, not a presidential decision or agreement among the leaders.",
+      "packet_url": "https://frus-1993-96-fep-team-assist.jagwilson.chatgpt.site/packets/iv-tokyo-g7-summit-reform-options-jul1993.pdf",
+      "backup_path": "documents/iv-tokyo-g7-summit-reform-options-jul1993.pdf",
+      "sha256": "870e50b5c67e8abb1f7f1150e17b29ca84c4b4387e20c436e9f53c5608351f87",
+      "bytes": 158608,
+      "provenance_page": 4
+    },
+    {
+      "id": "iv-fomc-mexico-swap-vote-mar24-1994",
+      "title": "FOMC votes to raise the Mexico swap line, March 24, 1994",
+      "vol": "1993–1996 · IV — Foreign Economic Policy",
+      "kind": "Published Federal Reserve transcript",
+      "file": "FOMC19940324confcall.pdf",
+      "pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "source": "https://www.federalreserve.gov/monetarypolicy/files/FOMC19940324confcall.pdf#page=3",
+      "citation": "Source: Board of Governors of the Federal Reserve System, Federal Open Market Committee, Transcript of Federal Open Market Committee Conference Call, March 24, 1994, participant roster and transcript.",
+      "scope": "Complete text as publicly released by the Federal Reserve, physical scans 1–6: two roster leaves and four transcript leaves through “End of Session.” The secretary notes that some opening comments on the tape were unintelligible.",
+      "reason": "Records the Treasury consultation, conditional structure, and 8–1 Federal Reserve vote to increase its temporary Mexico swap line from $700 million to $3 billion. It documents an authorization before the late-1994 peso crisis, not a draw on the facility.",
+      "packet_url": "https://frus-1993-96-fep-team-assist.jagwilson.chatgpt.site/packets/iv-fomc-mexico-swap-vote-mar24-1994.pdf",
+      "backup_path": "documents/iv-fomc-mexico-swap-vote-mar24-1994.pdf",
+      "sha256": "5a573742f7df7628839bba19588bb1fad5461d28f44415899f4f5b3efda21e74",
+      "bytes": 281793,
+      "provenance_page": 7
+    }
+  ]
+}
