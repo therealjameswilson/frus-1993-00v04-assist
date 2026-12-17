@@ -1,0 +1,51 @@
+{
+  "format": "gig-2027-packet-backup/v1",
+  "volume": "IV — Foreign Economic Policy",
+  "batch": 2,
+  "register_version": 507,
+  "original_register": "https://frus-global-issues-2027.jagwilson.chatgpt.site/print-packets/register.json",
+  "note": "Exact copies of previously published primary-source print packets. Original site links remain unchanged. Working citations and recorded boundaries are reproduced from the register.",
+  "entries": [
+    {
+      "vol": "1993–1996 · IV — Foreign Economic Policy",
+      "kind": "Declassified archival record",
+      "id": "iv-halifax-exchange-market-discussion-points-jun1995",
+      "title": "Points for Halifax Discussion on Exchange Markets (Halifax briefing book), June 1995",
+      "file": "2016-0136-M-A.pdf",
+      "pages": [
+        51,
+        52,
+        53
+      ],
+      "source": "https://www.clintonlibrary.gov/sites/default/files/finding_aids_a_z/2026-04/2016-0136-M-A.pdf#page=51",
+      "citation": "Source: William J. Clinton Presidential Library, Clinton Presidential Records, National Security Council, Executive Secretary, OA/ID 2586, “The Participation of President Clinton at the Halifax Economic Summit, June 15–17, 1995 [Briefing Book] [1],” “Points for Halifax Discussion on Exchange Markets,” June 1995, PDF scans 51–53.",
+      "scope": "Complete three-page talking-points paper, marked “Not for the public or press” at the time and since declassified. The original Confidential markings are struck through. The briefing paper itself has no personal author or exact date; the withdrawal list identifies June 1995, and the stamp on scan 51 identifies 2016-0136-M item 007 under E.O. 13526. The preceding exchange-markets background paper and following Jobs divider are not part of this record.",
+      "reason": "Proposes resisting fixed exchange-rate targets and another exchange-rate-system study. Supports coordination and possible market intervention while insisting on a boundary between exchange-rate and trade policy. These are proposed responses, not statements made or decisions adopted.",
+      "packet_url": "https://frus-global-issues-2027.jagwilson.chatgpt.site/print-packets/iv-halifax-exchange-market-discussion-points-jun1995.pdf",
+      "backup_path": "documents/iv-halifax-exchange-market-discussion-points-jun1995.pdf",
+      "sha256": "4adab9994e0a1879d243e557c0f2252aab892380e6d52d6985474a6e28fff3c2",
+      "bytes": 175214,
+      "provenance_page": 4
+    },
+    {
+      "vol": "1993–1996 · IV — Foreign Economic Policy",
+      "kind": "Declassified archival record",
+      "id": "iv-halifax-orderly-workout-arrangements-jun1995",
+      "title": "Orderly Workout Arrangements (Halifax briefing book), June 1995",
+      "file": "2016-0136-M-A.pdf",
+      "pages": [
+        75,
+        76
+      ],
+      "source": "https://www.clintonlibrary.gov/sites/default/files/finding_aids_a_z/2026-04/2016-0136-M-A.pdf#page=75",
+      "citation": "Source: William J. Clinton Presidential Library, Clinton Presidential Records, National Security Council, Executive Secretary, OA/ID 2586, “The Participation of President Clinton at the Halifax Economic Summit, June 15–17, 1995 [Briefing Book] [1],” “Orderly Workout Arrangements,” June 1995, PDF scans 75–76.",
+      "scope": "Complete two-page briefing paper. The original Confidential markings are struck through. The record itself has no personal author or exact date; the withdrawal list identifies June 1995, and the stamp on scan 75 identifies 2016-0136-M item 015 under E.O. 13526. The separate Emergency Financing Mechanism and Update on Mexico’s Stabilization papers are excluded.",
+      "reason": "Shows what the U.S. briefing book asked finance ministers and central banks to examine, from voluntary private-debt rescheduling to a possible temporary standstill. Explicitly counsels leaders not to endorse a specific mechanism; the paper is neither a G-7 decision nor an adopted IMF rule.",
+      "packet_url": "https://frus-global-issues-2027.jagwilson.chatgpt.site/print-packets/iv-halifax-orderly-workout-arrangements-jun1995.pdf",
+      "backup_path": "documents/iv-halifax-orderly-workout-arrangements-jun1995.pdf",
+      "sha256": "716263eb0717c344fc7b4d6e4f0d42e9fa230398f6655df7ac48d2b9b70cf313",
+      "bytes": 127595,
+      "provenance_page": 3
+    }
+  ]
+}
