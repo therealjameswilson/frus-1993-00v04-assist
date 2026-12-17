@@ -1,0 +1,52 @@
+{
+  "format": "gig-2027-packet-backup/v1",
+  "volume": "IV — Foreign Economic Policy",
+  "batch": 3,
+  "register_version": 510,
+  "original_register": "https://frus-global-issues-2027.jagwilson.chatgpt.site/print-packets/register.json",
+  "note": "Exact copies of previously published primary-source print packets. Original site links remain unchanged. Working citations and recorded boundaries are reproduced from the register.",
+  "entries": [
+    {
+      "vol": "1993–2000 · IV — Foreign Economic Policy, 1993–1996",
+      "id": "iv-tokyo-lake-rubin-scope",
+      "title": "Lake and Rubin to Clinton on the Tokyo Economic Summit, undated [July 1993]",
+      "kind": "Declassified archival record",
+      "file": "2016-0133-M-Release-B.pdf",
+      "pages": [
+        8,
+        9,
+        10
+      ],
+      "source": "https://www.clintonlibrary.gov/sites/default/files/finding_aids_a_z/2026-04/2016-0133-M-Release-B.pdf#page=8",
+      "citation": "Source: Clinton Library, Clinton Presidential Records, Records Management, OA/ID 868, “POTUS Briefing Books-Economic Summit, Tokyo, Japan, July 6-10, 1993 [1],” PDF scans 8–10. Confidential; declassified.",
+      "scope": "The three-page White House information memorandum “The Tokyo Economic Summit” under the Scope Paper divider. No date is printed on the memorandum; July 1993 is supplied from the briefing-book context.",
+      "reason": "Sets out U.S. negotiating objectives before the summit, including industrial market access and international economic coordination.",
+      "packet_url": "https://frus-global-issues-2027.jagwilson.chatgpt.site/print-packets/iv-tokyo-lake-rubin-scope.pdf",
+      "backup_path": "documents/iv-tokyo-lake-rubin-scope.pdf",
+      "sha256": "f6f49506e62b70eb8c83a91b73842e51b5b6a24a3a7812770d437b797cd833c6",
+      "bytes": 220411,
+      "provenance_page": 4
+    },
+    {
+      "vol": "1993–2000 · IV — Foreign Economic Policy, 1993–1996",
+      "id": "iv-tokyo-lake-rubin-uruguay",
+      "title": "Lake and Rubin to Clinton on the Uruguay Round at Tokyo, undated [July 1993]",
+      "kind": "MDR-released archival record",
+      "file": "2016-0133-M-Release-B.pdf",
+      "pages": [
+        28,
+        29,
+        30
+      ],
+      "source": "https://www.clintonlibrary.gov/sites/default/files/finding_aids_a_z/2026-04/2016-0133-M-Release-B.pdf#page=28",
+      "citation": "Source: Clinton Library, Clinton Presidential Records, Records Management, OA/ID 868, “POTUS Briefing Books-Economic Summit, Tokyo, Japan, July 6-10, 1993 [1],” PDF scans 28–30. No original classification marking is visible on the memorandum.",
+      "scope": "The three-page White House information memorandum “The Uruguay Round and the G-7 Summit,” immediately after the Tab 2 marker, ending before Tab 3. No date is printed; it anticipates July 5–6 talks.",
+      "reason": "Shows the outstanding U.S., European and Japanese positions before the Tokyo talks, rather than the final agreement.",
+      "packet_url": "https://frus-global-issues-2027.jagwilson.chatgpt.site/print-packets/iv-tokyo-lake-rubin-uruguay.pdf",
+      "backup_path": "documents/iv-tokyo-lake-rubin-uruguay.pdf",
+      "sha256": "63b38113ed2c007e569df46be2920e1f267bda8b79af53897858420b6f1cf85e",
+      "bytes": 173531,
+      "provenance_page": 4
+    }
+  ]
+}
