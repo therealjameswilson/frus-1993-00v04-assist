@@ -1,0 +1,10 @@
+{
+  "file": "documents/iv-fomc-august-22-1995-minutes.pdf",
+  "bytes": 753859,
+  "sha256": "90cfe9a774d906646afbd6646d3701679b93ff1d4a6bc051c2547f2bb4728c61",
+  "packet_pages": 8,
+  "source_pdf": "https://fraser.stlouisfed.org/files/docs/publications/FRB/1990s/frb_111995.pdf#page=40",
+  "source_scans": "40–46",
+  "printed_pages": "1025–1031",
+  "source_note": "reports/iv-fomc-august-22-1995-minutes-source-note.txt"
+}
