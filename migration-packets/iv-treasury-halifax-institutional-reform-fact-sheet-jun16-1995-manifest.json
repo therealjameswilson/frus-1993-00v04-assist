@@ -1,0 +1,14 @@
+{
+  "volume": "IV",
+  "source_register_anchor": "packet-iv-treasury-halifax-institutional-reform-fact-sheet-jun16-1995",
+  "original_public_source": "https://fraser.stlouisfed.org/docs/publications/treaspr/treasury_pressreleases_volume0349.pdf#page=189",
+  "original_public_packet": "https://frus-global-issues-2027.jagwilson.chatgpt.site/print-packets/iv-treasury-halifax-institutional-reform-fact-sheet-jun16-1995.pdf",
+  "sha256": "097e5ad98a7e6f5a8b7b5de0a77673c50cad2806a68386c5753bf820ed2933fc",
+  "byte_count": 143864,
+  "source_physical_scans": [
+    189,
+    190,
+    191
+  ],
+  "packet_provenance_page": 4
+}
