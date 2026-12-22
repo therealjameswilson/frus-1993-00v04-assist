@@ -1,0 +1,10 @@
+{
+  "id": "mexican-debt-disclosure-apr10",
+  "source_url": "https://www.govinfo.gov/content/pkg/PLAW-104publ6/pdf/PLAW-104publ6.pdf#page=17",
+  "existing_public_packet": "https://frus-1993-96-fep-team-assist.jagwilson.chatgpt.site/packets/mexican-debt-disclosure-apr10.pdf",
+  "physical_source_pages": "17\u201320",
+  "packet_pages": 5,
+  "bytes": 150175,
+  "sha256": "47333e35e98d645b6ec43b07d0e74cdd5694f8cfac4b1f02ae2a4d65fc23f956",
+  "verification": "Middle leaves pixel-identical; cropped first and last visible nonwhite pixels match GovInfo at 216 dpi, with other titles/enclosing Act closing matter omitted. Complete Title IV sections 401\u2013407. Source PDF text boundaries checked. Existing public packet mirrored unchanged; law establishes reporting, not disbursement."
+}
