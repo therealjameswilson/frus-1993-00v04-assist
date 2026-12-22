@@ -1,0 +1,10 @@
+{
+  "id": "iv-talbott-gore-haiti-economic-reform-sep5-1995",
+  "source_url": "https://www.clintonlibrary.gov/sites/default/files/finding_aids_a_z/2026-04/2015-0363-M.pdf#page=5",
+  "existing_public_packet": "https://frus-1993-96-fep-team-assist.jagwilson.chatgpt.site/packets/iv-talbott-gore-haiti-economic-reform-sep5-1995.pdf",
+  "physical_source_pages": "5 in full, first 120 PDF points from top of scan 6 (economic-policy continuation only)",
+  "packet_pages": 3,
+  "bytes": 171062,
+  "sha256": "4a20baf4e240051a43e577112499a1f53e55d4689d891183d4f21e08e7e1750d",
+  "verification": "Existing public economic excerpt, not full memorandum. Scan 5 exact raster at 72 and 216 dpi; embedded RGB crop of scan 6 exact at native 220 dpi (1876\u00d7367). Visually checked boundary, omission label and appended provenance. Document date and proposed meeting date kept distinct. No subsequent non-economic paragraphs included. Existing public PDF unchanged."
+}
