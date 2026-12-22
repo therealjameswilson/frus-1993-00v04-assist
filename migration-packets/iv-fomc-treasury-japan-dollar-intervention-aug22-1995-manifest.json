@@ -1,0 +1,10 @@
+{
+  "id": "iv-fomc-treasury-japan-dollar-intervention-aug22-1995",
+  "source_url": "https://www.federalreserve.gov/monetarypolicy/files/FOMC19950822meeting.pdf#page=3",
+  "existing_public_packet": "https://frus-1993-96-fep-team-assist.jagwilson.chatgpt.site/packets/iv-fomc-treasury-japan-dollar-intervention-aug22-1995.pdf",
+  "physical_source_pages": "3\u20135",
+  "packet_pages": 4,
+  "bytes": 224634,
+  "sha256": "90cfacada4fb95c029b74ed9c1c72be81a0d533a9dc75df435e9a0e149629b4f",
+  "verification": "Middle page raster identical; visually checked first and last crops against complete originals. Existing public PDF mirrored unchanged. Foreign-currency vote distinct from separate prepared briefing."
+}
