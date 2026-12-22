@@ -1,0 +1,10 @@
+{
+  "id": "iv-clinton-chirac-lyon-economic-agenda-feb1-1996",
+  "source_url": "https://www.clintonlibrary.gov/sites/default/files/finding_aids_a_z/2026-04/2015-0775-M.pdf#page=88",
+  "existing_public_packet": "https://frus-1993-96-fep-team-assist.jagwilson.chatgpt.site/packets/iv-clinton-chirac-lyon-economic-agenda-feb1-1996.pdf",
+  "physical_source_pages": "88 y28\u2013684 and y721\u2013786; 89 y224\u2013722; 90 y54\u2013258; 92 y104\u2013725; 93 y48\u2013253 (PDF points, full width); scan 91 omitted",
+  "packet_pages": 6,
+  "bytes": 1794387,
+  "sha256": "5c756d98016e07663d36278b7e18f7388ca3772e65a39f6816b07898c3d76c3d",
+  "verification": "All six RGB crop images byte-identical to original full-width clip raster at native 220 dpi. Visual check of headings, boundaries, retained diplomatic/economic nontechnical text, omitted regions and appended provenance. Release marker scan 81 and docket 82 establish OA 1084, record/folder 9600702, event Feb 1; NSC routing date Feb 10 not the meeting date. Existing public economic excerpts only, not entire memorandum; unchanged packet bytes."
+}
