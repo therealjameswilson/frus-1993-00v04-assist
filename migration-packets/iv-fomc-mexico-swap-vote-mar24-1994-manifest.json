@@ -1,0 +1,12 @@
+{
+  "id": "iv-fomc-mexico-swap-vote-mar24-1994",
+  "source_url": "https://www.federalreserve.gov/monetarypolicy/files/FOMC19940324confcall.pdf#page=3",
+  "existing_public_packet": "https://frus-1993-96-fep-team-assist.jagwilson.chatgpt.site/packets/iv-fomc-mexico-swap-vote-mar24-1994.pdf",
+  "existing_github_path": "documents/iv-fomc-mexico-swap-vote-mar24-1994.pdf",
+  "physical_source_pages": "1\u20136 (2 roster leaves and transcript pp. 1\u20134)",
+  "packet_pages": 7,
+  "provenance_page": 7,
+  "bytes": 281793,
+  "sha256": "5a573742f7df7628839bba19588bb1fad5461d28f44415899f4f5b3efda21e74",
+  "verification": "Existing full official release, exact raster match pages 1\u20136 at 72 and 216 dpi. Visual check of all scans: secretary note says opening comments unintelligible, ends End of Session. Vote 8 yes and Broaddus no, authorization not evidence of drawing. Appended provenance is physical page 7, not page 3. Original packet unchanged; existing GitHub PDF reused."
+}
