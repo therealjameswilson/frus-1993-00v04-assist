@@ -1,0 +1,10 @@
+{
+  "id": "iv-fomc-mexico-regular-swap-renewal-dec19-1995",
+  "source_url": "https://www.federalreserve.gov/monetarypolicy/files/FOMC19951219meeting.pdf#page=3",
+  "existing_public_packet": "https://frus-1993-96-fep-team-assist.jagwilson.chatgpt.site/packets/iv-fomc-mexico-regular-swap-renewal-dec19-1995.pdf",
+  "physical_source_pages": "3\u20138",
+  "packet_pages": 7,
+  "bytes": 560716,
+  "sha256": "3630ace611b05b54346d2a86ed09c1718cfd276fa74c516f6e34b7eb9d27d28c",
+  "verification": "Exact middle four pages raster identical; visually compared start and end cropped text with full original. Existing public PDF mirrored without edits. Separate staff briefing not duplicated."
+}
