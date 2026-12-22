@@ -1,0 +1,14 @@
+{
+  "source_url": "https://www.usitc.gov/publications/332/pub2926.pdf#page=11",
+  "existing_public_packet": "https://frus-1993-96-fep-team-assist.jagwilson.chatgpt.site/packets/iv-usitc-andean-trade-preferences-1994-evaluation-sep1995.pdf",
+  "original_pdf_pages": [
+    11,
+    12
+  ],
+  "public_packet_pages": 3,
+  "provenance_page": 3,
+  "sha256": "a185dd5ab2c1b00bb12eacad9fb45edeb53bf813b8f226ca988ea3e2eeae7ffa",
+  "byte_count": 10421,
+  "scope": "Complete published Executive Summary, not whole report",
+  "verification": "Both original source pages raster-identical; provenance and boundaries visually checked. Existing public packet copied exactly. No site cutover."
+}
