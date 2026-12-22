@@ -1,0 +1,10 @@
+{
+  "id": "iv-fomc-foreign-swap-network-renewal-nov13-1996",
+  "source_url": "https://www.federalreserve.gov/boarddocs/rptcongress/annual96/annual.pdf#page=168",
+  "existing_public_packet": "https://frus-1993-96-fep-team-assist.jagwilson.chatgpt.site/packets/iv-fomc-foreign-swap-network-renewal-nov13-1996.pdf",
+  "physical_source_pages": "168\u2013169",
+  "packet_pages": 3,
+  "bytes": 615926,
+  "sha256": "017f79a627f9e58cabf58cb4fb7c078ee99db0e284203814300977a54044f930",
+  "verification": "All four embedded images (page headers and selected regions) pixel-identical to 288-dpi original source crops at same coordinates. Complete unanimous renewal paragraph and accompanying table through Netherlands Bank. Existing public packet mirrored unchanged. Renewal authority, not a drawing; distinct from the Fisher briefing."
+}
