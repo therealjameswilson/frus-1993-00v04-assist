@@ -1,0 +1,10 @@
+{
+  "id": "iv-codel-barshefsky-singapore-dec9-11-1996",
+  "source_url": "https://www.govinfo.gov/content/pkg/CPRT-105WPRT38087/pdf/CPRT-105WPRT38087.pdf#page=13",
+  "existing_public_packet": "https://frus-1993-96-fep-team-assist.jagwilson.chatgpt.site/packets/iv-codel-barshefsky-singapore-dec9-11-1996.pdf",
+  "physical_source_pages": "13\u201315 (printed 6\u20138)",
+  "packet_pages": 4,
+  "bytes": 154101,
+  "sha256": "5093b4151dae1e6b0a1dd3e6b58062db0b4d09058f17d35611783f9f7969cc30",
+  "verification": "Exact retained vector text on each page, including original folios; all retained characters match original Unicode, font name, size, origins and bounding boxes to 0.01 point. At 72 dpi all retained nonwhite pixels match. Page 1 font subset glyph identifiers differ and higher-resolution raster differs slightly, so not certified identical at 216 dpi. Middle leaf identical. Visually checked full heading and both briefings; only previous Hong Kong material, Singapore section heading and subsequent Jeff Lang paragraph omitted. Provenance checked; existing public PDF mirrored byte-for-byte. Published congressional staff account, not executive memcon."
+}
