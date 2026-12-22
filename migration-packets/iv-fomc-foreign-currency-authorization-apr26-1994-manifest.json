@@ -1,0 +1,10 @@
+{
+  "id": "iv-fomc-foreign-currency-authorization-apr26-1994",
+  "source_url": "https://www.federalreserve.gov/monetarypolicy/files/FOMC19940510memo01.pdf#page=4",
+  "existing_public_packet": "https://frus-1993-96-fep-team-assist.jagwilson.chatgpt.site/packets/iv-fomc-foreign-currency-authorization-apr26-1994.pdf",
+  "physical_source_pages": "4\u20136; cover memorandum scan 1 verifies attachment 2",
+  "packet_pages": 4,
+  "bytes": 225305,
+  "sha256": "bf12144e3f798a83789e80b5a39d8aa6a8c7a3adc99e0ae84d967b20c9fbced3",
+  "verification": "Three exact source leaves at 72 and 216 dpi, all marked Authorized for Public Release. Attachment 2 includes paragraphs 1\u20139, with Mexico USD 3 billion in table, not evidence of drawing. Cover memo and other attachments excluded. Provenance checked; existing public packet mirrored unchanged."
+}
