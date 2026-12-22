@@ -1,0 +1,10 @@
+{
+  "id": "iv-kantor-hanway-japan-insurance-oct11-1994",
+  "source_url": "https://www.govinfo.gov/content/pkg/CREC-1995-11-16/pdf/CREC-1995-11-16-pt1-PgS17187-2.pdf#page=1",
+  "existing_public_packet": "https://frus-1993-96-fep-team-assist.jagwilson.chatgpt.site/packets/iv-kantor-hanway-japan-insurance-oct11-1994.pdf",
+  "physical_source_pages": "1 (printed S17187, columns 2\u20133)",
+  "packet_pages": 2,
+  "bytes": 161157,
+  "sha256": "c019ed8f64ff108e6e8431b20615f70a6872634ab4d908ea0532e0bf4bb6d4f3",
+  "verification": "Each of the three embedded grayscale crops (header, middle column including footnote, right column through signature) matches original GovInfo 180 dpi raster exactly at source coordinates (100,45), (547,232), (990,90). Visual boundary and provenance checked. Official congressional reprint, not signed original. Existing public PDF mirrored unchanged."
+}
