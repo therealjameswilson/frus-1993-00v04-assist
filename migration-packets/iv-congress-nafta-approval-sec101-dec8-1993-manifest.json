@@ -1,0 +1,10 @@
+{
+  "id": "iv-congress-nafta-approval-sec101-dec8-1993",
+  "source_url": "https://www.govinfo.gov/content/pkg/STATUTE-107/pdf/STATUTE-107-Pg2057.pdf#page=5",
+  "existing_public_packet": "https://frus-1993-96-fep-team-assist.jagwilson.chatgpt.site/packets/iv-congress-nafta-approval-sec101-dec8-1993.pdf",
+  "physical_source_pages": "5\u20136",
+  "packet_pages": 3,
+  "bytes": 1047704,
+  "sha256": "4746ed82a623916f83c77cdc505fc2de6995827ad37aa0db3140ea633b1b14e7",
+  "verification": "Complete section 101(a)\u2013(b) with title heading and folios, plus appended provenance. Every retained nonwhite pixel matches corresponding GovInfo source rendering at 216 dpi; surrounding sections masked. Visually checked boundaries. Existing public packet mirrored unchanged."
+}
