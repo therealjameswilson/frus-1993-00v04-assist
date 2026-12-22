@@ -1,0 +1,10 @@
+{
+  "source_url": "https://www.federalreserve.gov/monetarypolicy/files/FOMC19950310confcall.pdf",
+  "existing_public_packet": "https://frus-1993-96-fep-team-assist.jagwilson.chatgpt.site/packets/fed-mar10.pdf",
+  "source_pages": "1–14",
+  "packet_pages": 15,
+  "provenance_page": 15,
+  "sha256": "6b6b4bce3a61dc2df6e216f005e8071f73feff5b3e5557c494b400ca71860aa1",
+  "byte_count": 1029084,
+  "verification": "All fourteen source pages raster-identical, page sequence and transcript boundaries/provenance visually checked. Existing public packet exact copy; no cutover."
+}
