@@ -1,0 +1,10 @@
+{
+  "id": "lake-brussels",
+  "source_url": "https://www.clintonlibrary.gov/sites/default/files/finding_aids_a_z/2026-04/2015-0772-M-A.pdf#page=70",
+  "existing_public_packet": "https://frus-1993-96-fep-team-assist.jagwilson.chatgpt.site/packets/lake-brussels.pdf",
+  "physical_source_pages": "70; withdrawal sheet 40 confirms document 001k and folder",
+  "packet_pages": 2,
+  "bytes": 122769,
+  "sha256": "167d5a72e011bf602e73e417431ef72f068de97cfdf0139e6dbc96a75944fa87",
+  "verification": "Complete one-page signed January 7, 1994 Lake covering memorandum exact raster match at 72 and 216 dpi. Original release markings and seen stamp preserved. Tab A (Kantor) not located; not a complete memorandum-plus-attachment. Neighboring document excluded; source note and appended provenance checked. Existing public packet mirrored unchanged."
+}
